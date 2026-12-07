@@ -1,5 +1,6 @@
 du_*.txt
 du_*.err
 du_*.tmp
+disk_treemap_*.log
 logs/
 disk_treemap.html
